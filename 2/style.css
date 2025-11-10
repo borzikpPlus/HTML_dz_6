@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 80px;
+    height: 100%;
+    background-color: #999;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.menu {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.sidebar img {
+    width: 40px;
+    height: 40px;
+    display: block;
+    margin: 15px auto;
+    filter: grayscale(100%);
+    transition: 0.3s;
+}
+
+.sidebar img:hover {
+    filter: none;
+}
+
+.content {
+    margin-left: 100px;
+    padding: 30px;
+}
+
+p {
+    text-transform: uppercase;
+    color: #333;
+    line-height: 1.5;
+}
